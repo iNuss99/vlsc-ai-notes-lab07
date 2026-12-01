@@ -1,7 +1,6 @@
 # Lab 07 – Room Database & Coroutines
 
 - **Sinh viên:** Đỗ Minh Khoa – MSSV: 2500114713
-- **Lớp:** CNTT Kxx – VLSC
 - **Môn:** Phát triển Ứng dụng Di động Tích hợp AI
 
 ## Chức năng
